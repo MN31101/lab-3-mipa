@@ -3,7 +3,7 @@
 **Дашборд «Product Health: Acquisition · Engagement · Monetization»**
 Педько Микита, ІС-34 · дисципліна «Методи та інструменти продуктової аналітики»
 
-🔗 **Tableau Public:** https://public.tableau.com/app/profile/mykyta.pedko/viz/lab4mipa/ProductHealth
+🔗 **Tableau Public:** https://public.tableau.com/app/profile/mykyta.pedko/viz/lab-3-mipa/ProductHealth
 (опція «Show Sheets» увімкнена: кожен аркуш можна переглянути окремо)
 
 ![dashboard](screenshots/dashboard.png)
